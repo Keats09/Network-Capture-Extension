@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "Network Data Capture",
+  "version": "1.0.0",
+  "description": "Capture and analyze network traffic while browsing. Perfect for game development and API analysis.",
+  
+  "permissions": [
+    "debugger",
+    "storage",
+    "downloads",
+    "tabs"
+  ],
+  
+  "optional_permissions": [
+    "fileSystem"
+  ],
+  
+  "background": {
+    "service_worker": "background.js"
+  },
+  
+  "action": {
+    "default_popup": "popup.html"
+  },
+  
+  "host_permissions": [
+    "<all_urls>"
+  ]
+}

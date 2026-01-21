@@ -1,0 +1,24 @@
+# Browser data
+AppData/
+*.leveldb
+*.log
+*.LOG
+*.old
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Extension temp files
+temp_*.json
+*.tmp
+
+# Node modules (if any)
+node_modules/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
